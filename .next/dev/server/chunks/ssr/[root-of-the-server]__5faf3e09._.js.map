@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":["file:///home/dg/gledger-web/app/app/page.tsx"],"sourcesContent":["export default function Page() {\n  return (\n    <div className=\"space-y-2\">\n      <h1 className=\"text-xl font-semibold\">Dashboard</h1>\n      <p className=\"text-muted-foreground\">\n        Welcome to Gledger.\n      </p>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,+YAAC;QAAI,WAAU;;0BACb,+YAAC;gBAAG,WAAU;0BAAwB;;;;;;0BACtC,+YAAC;gBAAE,WAAU;0BAAwB;;;;;;;;;;;;AAK3C"}}]
+}

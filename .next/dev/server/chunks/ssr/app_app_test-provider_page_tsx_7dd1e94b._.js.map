@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///home/dg/gledger-web/app/app/test-provider/page.tsx"],"sourcesContent":["\"use client\";\n\nimport { useEffect, useState } from \"react\";\nimport { useProvider } from \"@/core/provider/ProviderContext\";\n\nexport default function Page() {\n  const provider = useProvider();\n  const [msg, setMsg] = useState(\"Checking...\");\n\n  useEffect(() => {\n    provider.testConnection().then((r) => setMsg(r.ok ? \"OK ✅\" : `Fail ❌ ${r.message}`));\n  }, [provider]);\n\n  return (\n    <div className=\"space-y-2\">\n      <h1 className=\"text-xl font-semibold\">Provider Test</h1>\n      <div>Active Provider: {provider.label}</div>\n      <div>Status: {msg}</div>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AAEA;AACA;AAHA;;;;AAKe,SAAS;IACtB,MAAM,WAAW,IAAA,mJAAW;IAC5B,MAAM,CAAC,KAAK,OAAO,GAAG,IAAA,kXAAQ,EAAC;IAE/B,IAAA,mXAAS,EAAC;QACR,SAAS,cAAc,GAAG,IAAI,CAAC,CAAC,IAAM,OAAO,EAAE,EAAE,GAAG,SAAS,CAAC,OAAO,EAAE,EAAE,OAAO,EAAE;IACpF,GAAG;QAAC;KAAS;IAEb,qBACE,+YAAC;QAAI,WAAU;;0BACb,+YAAC;gBAAG,WAAU;0BAAwB;;;;;;0BACtC,+YAAC;;oBAAI;oBAAkB,SAAS,KAAK;;;;;;;0BACrC,+YAAC;;oBAAI;oBAAS;;;;;;;;;;;;;AAGpB"}}]
+}
