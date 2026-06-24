@@ -1,10 +1,12 @@
 {
   "name": "gledger-workspace",
   "private": true,
-  "packageManager": "pnpm@9",
+  "packageManager": "pnpm@9.13.0",
   "scripts": {
-    "dev": "pnpm --filter web dev",
-    "build": "pnpm --filter web build",
-    "lint": "pnpm --filter web lint"
+    "dev": "pnpm --filter gledger-web dev",
+    "dev:backend": "pnpm --filter gledger-backend dev",
+    "dev:all": "pnpm --filter gledger-backend dev & pnpm --filter gledger-web dev",
+    "build": "pnpm --filter gledger-web build",
+    "lint": "pnpm --filter gledger-web lint"
   }
 }

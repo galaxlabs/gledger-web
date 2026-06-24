@@ -22,7 +22,7 @@ export const ConnectionStore = {
       id: "default-gledger",
       name: "Gledger (Default)",
       providerType: "gledger",
-      baseUrl: "http://localhost:5000", // change later
+      baseUrl: "http://localhost:5001", // Mock backend
       auth: { type: "none" },
     };
 
